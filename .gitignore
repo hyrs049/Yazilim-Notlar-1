@@ -1,0 +1,17 @@
+# Derlenmiş programlar
+*.exe
+*.out
+
+# Derleyici ve editör çıktıları
+build/
+*.o
+*.obj
+*.pdb
+*.ilk
+*.log
+.vscode/
+.vs/
+.idea/
+
+# Ayrı Git geçmişi ve deposu olan kargo projesi
+proje-1/
